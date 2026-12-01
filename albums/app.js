@@ -119,197 +119,329 @@ planning:
 
 const albums = [
   {
-    student: "17",
+    student: "01",
     published: true,
     featured: false,
-    title: "마음번역소 (The Heart Translation Bureau)",
-    artist: "레드벨벳 (학생 가상 기획)",
-    genre: "Pop, R&B, Synth-pop, Ballad",
-    cover: "./covers/student17.png",
-    color: "pink",
+    title: "BLUE, BELOW",
+    artist: "백예린 (학생 가상 기획)",
+    genre: "R&B, 인디",
+    cover: "./covers/student01.png",
+    color: "lavender",
     concept:
-      "말로 표현되지 못한 마음과 잘못 전달된 감정들이 모이는 가상의 '마음 번역소'를 배경으로 함. 멤버들은 번역소의 직원이 되어 다양한 사람들의 마음을 만나고, 이를 해석하는 과정에서 자신의 내면과 감정까지 발견.",
+      "사랑하는 것은 마치 깊은 바다 속에 들어가 쉽게 보지 못할 존재들을 보는 것이라고 생각한다. 누군가를 생각하고, 이야기를 하고, 알아가면서 나도 몰랐던 사랑을 대하는 모습과 그 사랑의 깊은 세상까지 알 수 있다. 이런 점을 고려해 핵심주제는 '사랑에 빠지다'이고 콘셉트는 '바다'이다.",
     planning:
-      "사람마다 마음을 표현하고 받아들이는 방식은 다르지만, 우리는 종종 타인의 마음을 이해하지 못하거나 자신의 감정을 숨기기도 함. 이런 마음들이 모이는 가상의 번역소 공간을 통해 사람 사이의 소통과 이해의 과정을 표현하고자 함.\n" +
-      "모든 마음이 완벽하게 전달되거나 번역될 수는 없음. 하지만 서로의 마음을 이해하려는 노력 자체가 소통의 시작이 될 수 있다는 것을 전하고 싶음.",
+      "'그의 바다', 'I am not your ocean anymore' 같은 바다를 소재로한 수록곡들이 있다. 이런 노래를 듣고 연장선으로 바다를 주제로 하여 앨범을 만들면 좋겠다고 생각했다. 그리고 바다를 통해 이전에는 성장과 아픔을 느꼈다면, 이번에는 진정으로 사랑을 하고 너와 같이 있고 싶다는 생각을 전하고자 이 앨범을 만들고 싶다.\n" +
+      "사랑을 빠진다면 그 사람과 둘이 깊은 바다 속으로 빠져 새로운 존재들을 발견한다는 메세지를 느꼈으면 좋겠다. 그리고 사랑을 빠진다는게 다른 사람이어도 좋지만 아티스트의 매력에 빠져 이 아티스트의 노래에 대한 숨겨진 메세지를 발견하면 좋겠다.",
     target:
-      "자신의 감정을 표현하는데 서툴거나, 타인의 마음을 이해하고 관계를 이어 나가는 과정에서 고민하는 사람들",
-    pdf: "./pdfs/student17.pdf",
+      "모든 연령층, 성별이 들었으면 좋겠지만 10대 후반~30대 초반이 들었으면 좋겠다. 지금 누군가와 사랑하고 있거나, 사랑에 대한 상처를 받은 사람들.",
+    pdf: "./pdfs/student01.pdf",
     tracks: [
       {
-        title: "빨간 우체통 (Red Mailbox)",
+        title: "심해 속 우리",
         isTitle: true,
-        suno: "https://suno.com/song/25142956-8669-47b4-b892-b2e89b376e66"
+        suno: "https://suno.com/song/e922b2aa-2727-43e4-8ce5-833ac6ca3d81"
       }
     ]
   },
   {
     student: "02",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 02",
-    genre: "미분류",
-    cover: "",
+    title: "UN: PLANNED (변수)",
+    artist: "청려",
+    genre: "어쿠스틱 팝 발라드, 소프트발라드",
+    cover: "./covers/student02.png",
     color: "lavender",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "모든 것을 계획하고 통제해야만 살아남을 수 있었던 청려의 삶에는 달갑지 않던 변수(콩이)의 존재. 청려는 콩이를 만나고 처음으로 완벽하지 않은 무계획의 순간을 사랑하게 된다. 반려견의 무조건적인 사랑과 그로부터 받는 위안과 애정을 담은 컨셉.",
+    planning:
+      "(소설 속에서) 청려가 완벽과 성취 없이 살아남을 수 없는 조건 속에서 자신을 소모하며 살다가, 삶에 대한 애정을 붙이고 현재의 삶을 이어가도록 마음 먹게 해주는 반려견 콩이의 입양이다. 이를 통해 반려견과 주인의 일상 속에서 꾸밈없는 행동과 반려견의 존재 자체에서 얻는 따뜻함, 함께하는 일상의 소중한 가치를 되새기게 하고자 한다.\n" +
+      "가장 평범한 순간을 특별하게 만드는 반려견의 존재를 통한 일상의 소중한 가치를 느끼기를 바란다. 내 곁의 작은 존재가 제 세상을 얼마나 다채롭고 따뜻하게 만들어주는지를 느끼고, 함께하는 하루가 얼마나 큰 선물인지를 깨닫기 바란다.",
+    target:
+      "티카(팬네임) & 애견인, 잔잔한 곡 러버들",
+    pdf: "./pdfs/student02.pdf",
+    tracks: [
+      {
+        title: "Unplanned",
+        isTitle: true,
+        suno: "https://suno.com/song/24fe717b-22fa-473f-adcc-93e0853ee9c0"
+      }
+    ]
   },
   {
     student: "03",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 03",
-    genre: "미분류",
-    cover: "",
+    title: "UNFINISHED: 청춘, 그리고 성장",
+    artist: "보이넥스트도어 (학생 가상 기획)",
+    genre: "경쾌한 팝, R&B, 어쿠스틱 팝",
+    cover: "./covers/student03.png",
     color: "mint",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "아직 완성되지 않은 청춘의 모습을 하나의 '책'에 비유하여 표현한다. 새로운 관계와 환경 속에서 겪는 고민과 실수, 도전과 성장을 담아내고, 하루 하루가 쌓여 소중한 나만의 '청춘'을 만든다는 메시지를 전달하고자 한다.",
+    planning:
+      "청춘은 언제나 즐겁고 행복한 순간만 있는 것이 아니라 고민과 실수, 새로운 도전이 함께 공존하는 과정이라고 생각한다. 이러한 청춘의 다양한 모습들이 모여 청춘을 만들어가고, 성장할 수 있다는 것을 음악으로 표현하고 싶어 이 앨범을 기획했다.\n" +
+      "완벽하지 않고 서툰 모습도 청춘의 한 부분이며, 하루의 경험이 쌓여 자신만의 '청춘'을 만들어 가고, 이 경험은 나를 더욱 성장시킬 것이라는 메세지를 전달하고 싶다. 또한, 청자가 자신의 일상을 소중하게 보고, 확정되지 않은 미래에 대한 불안보다 설렘과 기대를 느끼기 바란다.",
+    target:
+      "10대 후반부터 20대 초반의 청소년과 청년층을 주요 청자로 설정. 특히 새로운 환경과 관계 속에서 자신의 정체성을 찾아가며 여러 감정을 경험하고 있는 사람들에게 들려주고 싶다.",
+    pdf: "./pdfs/student03.pdf",
+    tracks: [
+      {
+        title: "Just Us",
+        isTitle: true,
+        suno: "https://suno.com/song/21a79e1d-a283-4922-8587-3a6526fd2e2b"
+      }
+    ]
   },
   {
     student: "04",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 04",
-    genre: "미분류",
-    cover: "",
+    title: "Heart Signal",
+    artist: "Hearts2Hearts(하츠투하츠) (학생 가상 기획)",
+    genre: "서머 청량 팝",
+    cover: "./covers/student04.png",
     color: "yellow",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "짝사랑을 시작한 소녀의 설렘과 고민을 담은 하이틴 앨범. 좋아하는 사람을 마주쳤을 때의 긴장감, 사소한 행동에도 의미를 부여하는 모습, 마음을 전하고 싶은 용기 등을 표현",
+    planning:
+      "누구나 한 번쯤 겪어보는 짝사랑의 서투르고 솔직한 마음을 하츠투하츠만의 유쾌하고 상큼한 에너지로 풀어내어 깊은 공감과 미소를 자아내기 위함.\n" +
+      "좋아하는 마음은 때로는 서툴고 부끄럽지만 그 자체로 충분히 아름답고 특별하다는 메시지. 짝사랑을 경험하는 사람들에게 설렘과 공감을 선사하고 자신의 감정을 솔직하게 표현하는 용기를 전하고자 함.",
+    target:
+      "신나고 에너제틱한 음악으로 기분 전환을 하고 싶은 10~20대 Z세대 및 K-POP 팬덤.",
+    pdf: "./pdfs/student04.pdf",
+    tracks: [
+      {
+        title: "Heart Signal",
+        isTitle: true,
+        suno: "https://suno.com/song/30541038-db62-4401-b880-fd60df0b0afc"
+      }
+    ]
   },
   {
     student: "05",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 05",
-    genre: "미분류",
-    cover: "",
+    title: "AM 2:00",
+    artist: "롱샷(LNGSHOT) (학생 가상 기획)",
+    genre: "R&B, 힙합",
+    cover: "./covers/student05.png",
     color: "peach",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "모두가 잠든 시간, 차가운 겨울 공기와 복잡한 낮의 인간관계 피로를 끄고 따뜻한 내 방 안에 혼자 남아 누리는 자유를 그린다. 누구에게 설명할 필요도 없고 타인의 기대를 맞출 필요 없는 아늑한 방 안, 고요하고 포근한 혼자만의 상태를 표현한다.",
+    planning:
+      "힙합과 R&B를 자유롭게 넘나들며 멤버 각자의 솔직한 개성을 선명하게 드러내는 아티스트 롱샷의 정체성과 모든 소음이 꺼진 겨울 새벽 2시 내 방 안이라는 컨셉이 만나 가장 꾸밈없고 진솔한 음악을 탄생시켰다.\n" +
+      "타인의 눈치와 기대에 얽매이지 않고, 차가운 바깥세상과 분리된 아늑한 내 방 안 새벽의 고요 속의 나를 마주할 때 진짜 자유와 내면의 단단한 힘을 얻을 수 있다.",
+    target:
+      "트렌드를 선호하는 10, 20대, 트렌드를 알아가는 40~50대",
+    pdf: "./pdfs/student05.pdf",
+    tracks: [
+      {
+        title: "AM2:00",
+        isTitle: true,
+        suno: "https://suno.com/song/7196cf30-3a33-40ea-918f-ea51a5784e08"
+      }
+    ]
   },
   {
     student: "06",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 06",
-    genre: "미분류",
-    cover: "",
+    title: "OFF STAGE",
+    artist: "이영지 (학생 가상 기획)",
+    genre: "R&B",
+    cover: "./covers/student06.png",
     color: "pink",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "무대 위 화려한 아티스트의 모습이 아닌, 무대가 끝난 뒤의 자연스럽고 편안한 모습의 이영지를 담는다. 대기실, 연습실, 녹음실, 집 등 일상적인 공간을 배경으로 필름 카메라와 자연스러운 스냅사진 같은 시각적 연출을 활용한다.",
+    planning:
+      "이영지는 자신감 넘치고 유쾌한 성격으로 대중에게 뚜렷한 이미지를 형성해왔다. 하지만 무대 위의 모습만으로는 이영지의 다양한 면모를 보여주기 어렵다. 따라서 기존의 이미지에서 벗어난 새로운 모습을 보여주고자 그동안 상대적으로 주목받지 못했던 무대 밖 이영지의 자연스럽고 인간적인 매력을 발견하고자 기획하였다.\n" +
+      "\"빛나는 순간만이 인생의 전부는 아니다.\" 화려한 성과나 타인의 시선에 집중하기 보다 지금 자신이 보내고 있는 일상과 소소한 순간들을 소중하게 바라보기를 바란다.",
+    target:
+      "일상적이고 편안한 음악을 선호하는 사람, 이영지의 음악과 개성을 좋아하는 10~20대 청년층 및 기존 팬덤.",
+    pdf: "./pdfs/student06.pdf",
+    tracks: [
+      {
+        title: "OFFSTAGE",
+        isTitle: true,
+        suno: "https://suno.com/song/ad6d65de-d4bb-47e6-8db9-d82ec56d06e6"
+      }
+    ]
   },
   {
     student: "07",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 07",
-    genre: "미분류",
-    cover: "",
+    title: "Blue hour (블루아워)",
+    artist: "엔서스",
+    genre: "남돌 섬머 청량 팝",
+    cover: "./covers/student07.png",
     color: "lavender",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "청춘 속 불안감, 청춘의 청량감 → 세계관 소개 및 설명 / 앞으로의 정체성",
+    planning:
+      "10~20대의 사람들이 느끼는 불안감을 모두가 가진 감정이라는 걸 소개하며 찬란한 그 시절을 즐기면 좋겠다는 바람을 나타내기 위해 만들었다.\n" +
+      "청량함, 청춘의 찬란함, 청춘 속 불안감의 대중적 요소",
+    target:
+      "10~20대 초반, 청춘 속에서 불안감, 외로움을 가지며 살아가는 사람들.",
+    pdf: "./pdfs/student07.pdf",
+    tracks: [
+      {
+        title: "Blue Hour",
+        isTitle: true,
+        suno: "https://suno.com/song/64663f6c-17d9-46fc-881e-86858436d8bd"
+      }
+    ]
   },
   {
     student: "08",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 08",
-    genre: "미분류",
-    cover: "",
+    title: "Energy Within You",
+    artist: "YoungA",
+    genre: "팝 록",
+    cover: "./covers/student08.png",
     color: "mint",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "영양소가 체내에서 에너지로 전환되어 생명활동의 원동력이 되듯, 꿈과 열정 그리고 회복도 삶을 움직이는 에너지가 된다는 의미를 담는다. 누구나 자신만의 잠재력과 가능성이 있으며, 이를 발견할 때 더욱 성장할 수 있음을 전달한다.",
+    planning:
+      "음식과 여러 영양소를 섭취할 때 우리는 움직일 수 있는 힘을 얻는다. 이와 비슷하게 꿈과 열정 그리고 다시 일어남은 청춘과 자신의 삶을 꾸려나가는 힘이 될 수 있다고 생각했다. 따라서 음악을 통해 지치고, 미래에 확신이 없는 10대들에게 다시 꿈을 찾고 열정을 다할 수 있는 용기를 이끌어내고자 한다.\n" +
+      "당신뿐 아니라 많은 사람들 또한 여러 고통과 불안이 있습니다. 지금 잠시 넘어졌다면, 다시 일어나봅시다. 누구나 자신만의 잠재력이 있으며, 작은 용기와 도전이 모여 큰 변화를 만들어낼 수 있습니다. → 청자가 다시 용기를 얻어 자신도 큰 가능성이 있는 존재임을 깨닫게 한다.",
+    target:
+      "현재 어려움이 있는 사람, 특히 10대를 주된 청자로 하고 있다. 10대들의 불안과 힘듦을 위로하고 용기를 북돋아준다.",
+    pdf: "./pdfs/student08.pdf",
+    tracks: [
+      {
+        title: "Energy Within You",
+        isTitle: true,
+        audio: "./audio/student08.mp3"
+      }
+    ]
   },
   {
     student: "09",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 09",
-    genre: "미분류",
-    cover: "",
+    title: "MIDNIGHT ECHO",
+    artist: "레드벨벳 (학생 가상 기획)",
+    genre: "R&B, 네오소울, 얼터너티브 R&B, 발라드",
+    cover: "./covers/student09.png",
     color: "yellow",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "한밤중에 떠오르는 지나간 기억과 복잡한 감정을 표현한다. 밤이라는 공간을 배경으로 사랑과 그리움, 내면의 감정을 음악적으로 풀어낸다.",
+    planning:
+      "레드벨벳의 Velvet 콘셉트를 바탕으로 감각적이고 세련된 R&B 중심의 앨범을 제작하고자 한다. 밤과 기억이라는 소재를 활용해 아티스트의 깊이 있는 음악적 매력을 보여 주기 위해 기획하였다.\n" +
+      "지나간 기억과 감정도 자신을 이루는 소중한 일부이며, 이를 받아들이는 과정에서 성장할 수 있다는 메시지를 전달하고자 한다.",
+    target:
+      "10대 청소년 및 2030세대 청년 등 K-POP을 좋아하고 즐겨듣는 사람들.",
+    pdf: "./pdfs/student09.pdf",
+    tracks: [
+      {
+        title: "Midnight Echo",
+        isTitle: true,
+        suno: "https://suno.com/song/6482950c-6ec7-4db6-ae6b-2e215e8b91eb"
+      }
+    ]
   },
   {
     student: "10",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 10",
-    genre: "미분류",
-    cover: "",
+    title: "RAW: In My World",
+    artist: "최연준 (학생 가상 기획)",
+    genre: "힙합, 팝, R&B",
+    cover: "./covers/student10.png",
     color: "peach",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "연준 특유의 자유분방함, 경계없음, 무대 위의 존재감, 화려한 삶 뒤 느끼는 고독함과 외로움, 방황 등을 타이틀곡과 수록곡들을 이용하여 '최연준'을 나타내고자 한다. 강렬하고 빠른 박자로 무대 위 자유분방함, 존재감 및 카메라에 담긴 화려한 삶을 나타내고, 수록곡 끝으로 갈수록 연준이 느끼는 불안과 방황, 아이돌 '연준' 뒤에 숨겨진 날것 그대로의 '최연준'을 표현하고자 함.",
+    planning:
+      "많은 사람들이 아이돌이란 직업이 쉽게 돈을 벌고 편하게 일할 수 있는 직업이라 생각한다. 나 역시도 한때 아이돌에 관심을 가지지 않았을 무렵 아이돌의 삶을 사는게 쉬운 일 일것이라고만 생각했다. 그러나 연준에 대해 알게되고 아이돌이란 직업에 관심을 갖게 되었을 때 화려함과 아름다움보다는 개인이 느끼는 외로움과 방황이 가장 눈에 띄었다. 또한 '아이돌 연준'이란 프레임 뒤 '인간 최연준'을 궁금해하는 사람들은 많이 없는 것 같아 보여 '아이돌+최연준'을 앨범을 통해 나타내고자 하였다. '아이돌'도 '최연준'의 일부라서 이를 잘 드러낼 수 있는 효과적인 방법이라 생각했다. 따라서 나는 더 많은 팬들이 아이돌 연준과 최연준을 함께 기억해주길 바라는 마음으로 이를 기획하게 되었다.\n" +
+      "우리와 다른 삶, 화려함을 살고 있지만 이것은 사회가 그에게 덧씌운, 진짜 최연준을 숨기는 것임을, 최연준도 우리와 별반 다르지 않은 자신에게 주어진 일을 하고 삶을 사는 인격체임을 생각했으면 좋겠다.",
+    target:
+      "투모로우바이투게더(연준이 속한 그룹)의 노래를 사랑하고 '최연준'이란 한 인격체를 더 알아가고 싶어하는 팬들",
+    pdf: "./pdfs/student10.pdf",
+    tracks: [
+      {
+        title: "When the Lights Go Down",
+        isTitle: true,
+        suno: "https://suno.com/song/ee4b184d-e0e6-4e00-bfbb-c4348f7a0a35"
+      }
+    ]
   },
   {
     student: "11",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 11",
-    genre: "미분류",
-    cover: "",
+    title: "Timeless Hotel (타임리스 호텔)",
+    artist: "아이유 (학생 가상 기획)",
+    genre: "재즈, 스윙, 팝, R&B, 신스팝, 발라드",
+    cover: "./covers/student11.png",
     color: "pink",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "주제: 시간과 시대가 달라져도 이어지는 인간의 삶과 감정, 그리고 그 속에서 발견하는 다양한 이야기 / 콘셉트: 시간 여행자가 우연히 발견한 신비로운 호텔에서 머물며 서로 다른 시대와 공간을 여행하는 이야기",
+    planning:
+      "시대마다 다른 음악과 문화를 하나의 앨범에 담아 청자들에게 색다른 음악적 경험을 제공하길 희망. 또한 과거부터 미래까지 시간 여행을 하는 듯한 독특한 세계관을 통해 아이유의 다양한 음악적 장르와 표현력을 보여주고자 함.\n" +
+      "시대와 환경은 끊임없이 변하지만 그 안에서 살아가는 사람들의 감정과 이야기는 서로 연결되어 있다는 메시지를 전달하고자 함. 또한 청자들이 서로 다른 시대와 문화를 경험하며 다양성의 가치를 느끼기를 바람.",
+    target:
+      "연령층은 모든 세대이며 특히 여러 장르를 경험하고 싶은 음악 애호가들에게 추천한다",
+    pdf: "./pdfs/student11.pdf",
+    tracks: [
+      {
+        title: "Timeless Hotel",
+        isTitle: true,
+        suno: "https://suno.com/song/65a56628-4e6a-4414-9dbb-9ae71980975f"
+      }
+    ]
   },
   {
     student: "12",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 12",
-    genre: "미분류",
-    cover: "",
+    title: "나루",
+    artist: "AKMU (학생 가상 기획)",
+    genre: "댄스팝, 신스팝",
+    cover: "./covers/student12.png",
     color: "lavender",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "좁은 바닷목을 건너는 배가 다니는 일정한 곳이라는 뜻이다. <항해>부터 <개화>까지 자신만의 섬에서 꽃을 피운 후 다른 이에게까지 전하러 배를 타는 컨셉이다. 화합과 연대를 추구한다.",
+    planning:
+      "<항해>에서 <개화>까지 이어지는 앨범명에서 새로운 악뮤만의 섬을 찾아 꽃을 피운 모습을 상상했다. 여기서 다음 컨셉은 <나루>로 다른 이에게까지 전파하고자하는 의지를 담았다. 너로 가는 여정을 담음으로써 희망과 연대감을 전하고 싶다.\n" +
+      "각자 자신의 섬에서 벗어나 다른 모습에 주의를 기울인다면 서로를 이해할 수 있다. 더 큰 바다로 나아가면 자신의 섬이 얼마나 작은지 알고 진정한 화합의 가치를 발견할 수 있다.",
+    target:
+      "모든 세대를 아우르는 악뮤의 대중성을 이용해 나이를 불문한 일반적인 대중을 청자로 세대 간 공감대를 형성하는 앨범을 기획하고자 한다.",
+    pdf: "./pdfs/student12.pdf",
+    tracks: [
+      {
+        title: "Near",
+        isTitle: true,
+        suno: "https://suno.com/song/690a8c63-269e-4e83-a7f7-516fef72ffa2"
+      }
+    ]
   },
   {
     student: "13",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 13",
-    genre: "미분류",
-    cover: "",
+    title: "IVE the Royal",
+    artist: "아이브 (학생 가상 기획)",
+    genre: "댄스",
+    cover: "./covers/student13.png",
     color: "mint",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "자신만의 궁전을 스스로 건설하고 취향에 맞게 꾸며나가는 모습. 주체적인 퀸의 이야기. 남의 인정을 기다리지 않고 스스로의 존재만으로 이미 완벽한 왕국을 완성한다는 서사.",
+    planning:
+      "'누구를 롤모델로 삼고있다'가 만연한 세상에서 '나'를 롤모델로 삼는 일은 자기애를 컨셉으로 하는 아이브만 할 수 있는 앨범임. 아이브를 롤모델로 여기는 팬들에게 '너'도 누군가나 자신의 꿈이 될 수 있다며 희망을 심어주는 메시지를 전달.\n" +
+      "외부적인 요소에 의존하지 말고 내부적인 요소에도 집중하며 내면의 성장에 도움이 됐으면 함.",
+    target:
+      "11세~55세, 어린 연령층과 그들의 부모님, 20·30대의 코어 팬들",
+    pdf: "./pdfs/student13.pdf",
+    tracks: [
+      {
+        title: "Queen of Hearts",
+        isTitle: true,
+        suno: "https://suno.com/song/381dcafd-3cb1-4c93-8705-f73c70da2ac6"
+      }
+    ]
   },
   {
     student: "14",
@@ -338,45 +470,78 @@ const albums = [
   },
   {
     student: "15",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 15",
-    genre: "미분류",
-    cover: "",
+    title: "Unwritten",
+    artist: "pH-1 (학생 가상 기획)",
+    genre: "로파이 힙합, 얼터너티브 R&B",
+    cover: "./covers/student15.png",
     color: "peach",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "거친 질감의 종이 위에 여러 겹 겹쳐진 반투명 트레이싱지와 그 위에 번져버린 잉크 자국을 초근접으로 감성적 묘사",
+    planning:
+      "끊임없이 달리며 치열하게 살아가는 현대인들과 20대 청춘들에게 때로는 '아무것도 하지 않고 쉬어가는 시간'도 삶에 꼭 필요하다는 메시지를 전하고 싶다. 바쁜 일상 속 나만의 안식처에서 온전한 휴식을 취하고 자아 성찰을 하는 순간을 기록하고자 이 앨범을 기획했다.\n" +
+      "\"내가 정말 원하는 삶은 무엇인가?\"라는 질문에 스스로 답할 수 있는 용기를 얻기를 바란다. 남들의 속도에 휩쓸려 길을 잃었을 때 내면의 목소리에 귀를 기울이며 스스로 온전히 이해하고 수용하는 따뜻한 치유와 성찰의 시간이 되기를 바란다.",
+    target:
+      "바쁜 일상 속에서 위로와 여유가 필요한 2030 청춘남녀, 복잡한 생각에서 벗어나 편안하게 들을 수 있는 감성적인 힙합, 알앤비 음악을 선호하는 리스너",
+    pdf: "./pdfs/student15.pdf",
+    tracks: [
+      {
+        title: "Unwritten",
+        isTitle: true,
+        suno: "https://suno.com/song/91cf403c-2a84-490d-aa8b-4b7048ef0eb3"
+      }
+    ]
   },
   {
     student: "16",
-    published: false,
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 16",
-    genre: "미분류",
-    cover: "",
+    title: "BE FREE (자유롭게)",
+    artist: "김재중 (학생 가상 기획)",
+    genre: "팝, 록발라드",
+    cover: "./covers/student16.png",
     color: "pink",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    concept:
+      "핵심주제는 자유. 틀에 얽매이지 않고 자신만의 음악과 색깔로 자유롭게 표현.",
+    planning:
+      "틀에 얽매이기보단 자신이 하고 싶은 것을 하며 자유롭게 세상을 살아가라는 메시지를 이 앨범을 통해 전달하고 싶어서.\n" +
+      "남들의 시선이나 정해진 틀에 얽매이지 말고 자신만의 길을 자유롭게 걸어가자는 메시지를 전달한다. 누구나 자신만의 색깔과 가능성을 가지고 있으며, 스스로를 믿고 도전하자는 의미를 담고 있다.",
+    target:
+      "락, 댄스, 발라드를 좋아하는 사람",
+    pdf: "./pdfs/student16.pdf",
+    tracks: [
+      {
+        title: "나만의 궤도",
+        isTitle: true,
+        suno: "https://suno.com/song/4e3df9ad-486e-4c47-a73e-56d059768dc9"
+      }
+    ]
   },
   {
-    student: "01",
-    published: false,
+    student: "17",
+    published: true,
     featured: false,
-    title: "",
-    artist: "학생 01",
-    genre: "미분류",
-    cover: "",
-    color: "lavender",
-    concept: "",
-    planning: "",
-    target: "",
-    tracks: []
+    title: "마음번역소 (The Heart Translation Bureau)",
+    artist: "레드벨벳 (학생 가상 기획)",
+    genre: "Pop, R&B, Synth-pop, Ballad",
+    cover: "./covers/student17.png",
+    color: "pink",
+    concept:
+      "말로 표현되지 못한 마음과 잘못 전달된 감정들이 모이는 가상의 '마음 번역소'를 배경으로 함. 멤버들은 번역소의 직원이 되어 다양한 사람들의 마음을 만나고, 이를 해석하는 과정에서 자신의 내면과 감정까지 발견.",
+    planning:
+      "사람마다 마음을 표현하고 받아들이는 방식은 다르지만, 우리는 종종 타인의 마음을 이해하지 못하거나 자신의 감정을 숨기기도 함. 이런 마음들이 모이는 가상의 번역소 공간을 통해 사람 사이의 소통과 이해의 과정을 표현하고자 함.\n" +
+      "모든 마음이 완벽하게 전달되거나 번역될 수는 없음. 하지만 서로의 마음을 이해하려는 노력 자체가 소통의 시작이 될 수 있다는 것을 전하고 싶음.",
+    target:
+      "자신의 감정을 표현하는데 서툴거나, 타인의 마음을 이해하고 관계를 이어 나가는 과정에서 고민하는 사람들",
+    pdf: "./pdfs/student17.pdf",
+    tracks: [
+      {
+        title: "빨간 우체통 (Red Mailbox)",
+        isTitle: true,
+        suno: "https://suno.com/song/25142956-8669-47b4-b892-b2e89b376e66"
+      }
+    ]
   }
 ];
 
