@@ -1,0 +1,133 @@
+/* ---------- 좋아요 ♡ ---------- */
+
+.like-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  cursor: default;
+}
+
+.like-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-left: -8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.like-button:focus-visible {
+  outline: 2px solid var(--pink);
+}
+
+.like-button svg {
+  width: 26px;
+  height: 26px;
+  fill: transparent;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+  transition: fill 0.15s, stroke 0.15s, transform 0.15s;
+}
+
+.like-button:hover svg {
+  transform: scale(1.1);
+}
+
+.like-button.liked svg {
+  fill: #ff3b5c;
+  stroke: #ff3b5c;
+}
+
+.like-button.pop svg {
+  animation: like-pop 0.4s ease;
+}
+
+.like-count {
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: bold;
+}
+
+.like-row-featured {
+  margin-top: 14px;
+}
+
+.like-row-detail {
+  margin-top: 12px;
+}
+
+.like-row-detail + .title-track-player {
+  margin-top: 10px;
+}
+
+.detail-cover[data-like-cover] {
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.like-burst {
+  position: absolute;
+  z-index: 50;
+  width: 130px;
+  height: 130px;
+  margin: -65px 0 0 -65px;
+  pointer-events: none;
+  animation: like-burst 0.9s ease forwards;
+}
+
+.like-burst svg {
+  width: 100%;
+  height: 100%;
+  fill: #ff3b5c;
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.45));
+}
+
+.like-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 60;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #f1eafa;
+  color: #3d2f4f;
+  font-size: 0.9rem;
+  transform: translateX(-50%);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+@keyframes like-pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.35); }
+  70% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+
+@keyframes like-burst {
+  0% { opacity: 0; transform: scale(0.3); }
+  25% { opacity: 1; transform: scale(1.15); }
+  45% { transform: scale(0.95); }
+  75% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .like-button.pop svg {
+    animation: none;
+  }
+}
